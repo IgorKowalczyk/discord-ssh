@@ -21,8 +21,8 @@ importers:
         specifier: ^7.1.2
         version: 7.1.2
       systeminformation:
-        specifier: ^5.28.2
-        version: 5.28.3
+        specifier: ^6.0.0
+        version: 6.4.1
     devDependencies:
       '@igorkowalczyk/eslint-config':
         specifier: ^3.2.1
@@ -1208,6 +1208,7 @@ packages:
   eslint@9.39.2:
     resolution: {integrity: sha512-LEyamqS7W5HB3ujJyvi0HQK/dtVINZvd5mAAp9eT5S/ujByGjiZLCzPcHVzuXbpJDJF/cxwHlfceVUDZ2lnSTw==}
     engines: {node: ^18.18.0 || ^20.9.0 || >=21.1.0}
+    deprecated: This version is no longer supported. Please see https://eslint.org/version-support for other options.
     hasBin: true
     peerDependencies:
       jiti: '*'
@@ -1929,9 +1930,9 @@ packages:
     resolution: {integrity: sha512-MeQTA1r0litLUf0Rp/iisCaL8761lKAZHaimlbGK4j0HysC4PLfqygQj9srcs0m2RdtDYnF8UuYyKpbjHYp7Jw==}
     engines: {node: ^14.18.0 || >=16.0.0}
 
-  systeminformation@5.28.3:
-    resolution: {integrity: sha512-crbaZrBH3TpTbqc0PKFqnUFHdAJOxV9UhF3KCGSrf+YP+SkoMHmxU2Nr9yIG2xgCr4645Z9Ec4GHQQQ7kGX/HA==}
-    engines: {node: '>=8.0.0'}
+  systeminformation@6.4.1:
+    resolution: {integrity: sha512-IEwZCKelE48T7rxsdreP8XkZRWBiZ94NaSc4geLaiTo8LwNNlo4GtwKvyXuttZoqinXzrccs5s4CtlWzRXM19Q==}
+    engines: {node: '>=20.0.0'}
     os: [darwin, linux, win32, freebsd, openbsd, netbsd, sunos, android]
     hasBin: true
 
@@ -4365,7 +4366,7 @@ snapshots:
     dependencies:
       '@pkgr/core': 0.2.9
 
-  systeminformation@5.28.3: {}
+  systeminformation@6.4.1: {}
 
   tapable@2.3.0: {}
 

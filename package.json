@@ -16,7 +16,7 @@
     "discord.js": "^14.25.1",
     "dotenv": "^17.2.3",
     "strip-ansi": "^7.1.2",
-    "systeminformation": "^5.28.2"
+    "systeminformation": "^6.0.0"
   },
   "devDependencies": {
     "@igorkowalczyk/eslint-config": "^3.2.1",
